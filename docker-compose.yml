@@ -1,0 +1,15 @@
+version: '1.0'
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+    environment:
+      - APPENV=dev
+    ports:
+      - 3000:3000
+    volumes:
+      - ..:/workspace
+    user: vscode
+    command: sleep infinity

@@ -1,5 +1,6 @@
 {
   "name": "Node API Dev",
+  "dockerComposeFile": "docker-compose.yml",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -15,9 +16,5 @@
     "ghcr.io/devcontainers/features/node:1": {}
   },
   "postCreateCommand": "npm install",
-  "forwardPorts": [3000],
-  "build": {
-    "context": "..",
-    "dockerfile": ".devcontainer/Dockerfile"
-  }
+  "forwardPorts": [3000]
 }
